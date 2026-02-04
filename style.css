@@ -1,0 +1,137 @@
+.box {
+  height: 200px;
+  width: 200px;
+  background-color: aqua;
+  animation: boxAnimation 1s ease-out 0s infinite alternate;
+}
+
+.section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+@keyframes boxAnimation {
+  0% {
+    /* background-color: orange; */
+
+    transform: scale(1);
+  }
+
+  100% {
+    /* width: 500px;         */
+    /* background-color: green; */
+    transform: scale(2);
+  }
+}
+
+h1 {
+  text-align: center;
+}
+
+.box2 {
+  width: 500px;
+  height: 100px;
+  background-color: blue;
+  animation: sliding 2s linear 1s infinite alternate;
+  display: flex;
+  justify-content: center;
+}
+
+.box2 > h1 {
+  font-size: 50px;
+  color: yellow;
+}
+@keyframes sliding {
+  0% {
+    transform: translateX(-500px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+
+.box3 {
+  width: 300px;
+  height: 300px;
+  border: 10px solid gray;
+  border-radius: 50%;
+  border-top: 10px solid blue;
+  animation: loader 1s ease 0s infinite;
+}
+
+@keyframes loader {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.box-4 {
+  width: 300px;
+  height: 400px;
+  border-radius: 50% 50% 0 0;
+  animation: siren 1s linear 0s infinite alternate;
+}
+
+
+
+@keyframes siren {
+  0% {
+    background: red;
+  }
+  50% {
+    background: blue;
+  }
+  100% {
+    background: red;
+  }
+}
+
+
+
+.ball {
+  width: 60px;
+  height: 60px;
+  background: orange;
+  border-radius: 50%;
+  animation: bounce 1s infinite ease-in-out;
+}
+
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(200px);
+    box-shadow: -10px -10px 40px black;
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+
+.clock {
+  width: 200px;
+  height: 200px;
+  border: 6px solid black;
+  border-radius: 50%;
+  position: relative;
+  
+}
+
+.hand {
+  width: 2px;
+  height: 90px;
+  background: black;
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform-origin: bottom;
+  animation: rotateHand 60s linear infinite;
+}
+
+@keyframes rotateHand {
+  to { transform: rotate(360deg); }
+}
